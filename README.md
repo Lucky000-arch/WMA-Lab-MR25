@@ -19,6 +19,7 @@ This repository contains my weekly lab experiments for the Web and Mobile Applic
 | --- | --- | --- |
 | 01 | Creating a basic web page with HTML and CSS | [Week-01](Week-01/) |
 | 02 | HTML elements: headings, lists, hyperlinks and images | [Week-02](Week-02/) |
+| 03 | CSS layout and design foundations: website layout clone | [Week-03](Week-03/) |
 
 ## Running the experiments
 
